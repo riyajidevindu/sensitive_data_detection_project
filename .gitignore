@@ -6,7 +6,6 @@ __pycache__/
 *.pyd
 .Python
 env/
-.env
 .venv/
 ENV/
 
@@ -23,7 +22,6 @@ build/
 *.egg-info/
 
 # IDEs
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -59,9 +57,9 @@ logs/
 .ipynb_checkpoints
 
 # Environment variables
-.env.local
 .env.development.local
 .env.test.local
 .env.production.local
 
 /sessions
+config.bat
